@@ -1,0 +1,100 @@
+{
+    "intents":[
+
+        {
+            "tag":"greeting",
+            "patterns": [
+                "Hi there",
+                "How are you",
+                "Is anyone there?",
+                "Hey",
+                "hola",
+                "hello",
+                "Good Day",
+                "Namastay",
+                "yo"
+            ],
+            "responses":[
+                "Hello",
+                "Good to see you Again",
+                "Hi there, how are you?"
+            ],
+            "context":[
+                ""
+            ]
+        },
+        {
+            "tag":"goodbye",
+            "patterns":[
+                "Bye",
+                "see you again",
+                "get loss",
+                "till next time",
+                "by by "
+            ],
+            "responses":[
+                "see you!",
+                "have a nice day",
+                "bye! comeback again soon.",
+                "go for good"
+            ]
+        },
+        {
+            "tag":"thanks",
+            "patterns":[
+                "thank you",
+                "thanksfull",
+                "thats helpfull",
+                "Awesome! thanks",
+                "thanks for helping"
+            ],
+            "responses":[
+                "happy to help",
+                "any time",
+                "my pleasure"
+            ],
+            "context":[
+                ""
+            ]
+        },
+        {
+            "tag":"jokes",
+            "patterns":[
+                "tell me a joke",
+                "joke",
+                "make me laugh"
+            ],
+            "responses":[
+                "if you don't study, your life will we a joke",
+                "go get your sheat, you are a bad person"
+            ],
+            "context":[
+                ""
+            ]
+        },
+        {
+            "tag":"Date and Time",
+            "patterns":[
+                "what is the time",
+                "what is the date",
+                "date",
+                "time",
+                "tell me date","day","what is today"
+            ],
+            "responses":[
+                "date and time"
+            ]
+        },
+        {
+            "tag":"programmer",
+            "patterns":[
+                "who made you",
+                "who design you",
+                "who programmed you"
+            ],
+            "responses":[
+                "i was made by aman singh bisht"
+            ]
+        }
+    ]
+}
